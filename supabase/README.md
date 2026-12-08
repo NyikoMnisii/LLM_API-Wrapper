@@ -15,7 +15,7 @@ This schema — specifically `chat_conversations`/`chat_messages` — changes
 that. Treat adopting it as a real scope decision (a diff to `PRD.md`, per its
 own change-process rule), not an automatic wire-up. Nothing in the FastAPI
 backend or the Expo app reads from this schema yet; the frontend's "My Farm",
-"Alerts", and "Profile" screens still render `frontend/src/data/mock*.ts`.
+"Alerts", and "Profile" screens still render `frontend/src/data/mock*.ts`.  
 
 ## Apply it
 

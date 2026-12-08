@@ -98,16 +98,14 @@ const styles = StyleSheet.create({
 
 const webStyles = {
   webOuter: {
+    flex: 1,
     alignItems: "center",
     ...Platform.select({
-      native: { flex: 1 },
       web: {
-        height: "100%" as ViewStyle["height"],
+        height: "100vh" as ViewStyle["height"],   // definite height regardless of ancestors
         width: "100%" as ViewStyle["width"],
         minHeight: 0,
         overflow: "hidden" as const,
-        display: "flex" as const,
-        flexDirection: "column" as const,
       },
     }),
   } as ViewStyle,
@@ -115,14 +113,7 @@ const webStyles = {
   webFrame: {
     width: "100%",
     maxWidth: 480,
-    ...Platform.select({
-      native: { flex: 1 },
-      web: {
-        flex: 1,
-        minHeight: 0,
-        display: "flex" as const,
-        flexDirection: "column" as const,
-      },
-    }),
+    flex: 1,
+    minHeight: 0,
   } as ViewStyle,
 };
